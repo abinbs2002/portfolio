@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>My-form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loginpage">
+    <div class="logincontainer">
+        <div class="form">
+          <h1>Login</h1>
+            <form action="#" method="POST">
+                <div>
+                    <label for="username"><b>Name</b></label>
+                    <input type="text" name="name" placeholder="Name" id="username" pattern="[A-Za-z ]+" required="">
+                </div>
+                <div>
+                    <label for="useremail"><b>Email</b></label>
+                    <input type="email" name="email" placeholder="Email" id="useremail" required="">
+                </div>
+                <div>
+                    <label for="userpassword"><b>Password</b></label>
+                    <input type="password" name="password" placeholder="Password" id="userpassword" pattern=".{8,}" required="">
+                </div>
+                     <input type="submit" value="Login">
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+

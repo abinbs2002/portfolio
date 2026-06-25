@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html>
+<head>
+      <style>
+           body
+               {
+                 background:#5ACFC9;
+                 color:black;
+                 font-family: Arial, sans-serif;
+                 margin:0;
+                } 
+   /*layout*/
+            .layout
+                  {
+                    display:flex;
+                    height:100vh;
+                    flex-direction:column;
+                    width:100%;
+                   }
+  
+
+   /*navbar*/
+            .navbar{
+                    background-color:red;
+                    display:flex;
+                    justify-content:space-between;
+                    align-items:center;
+                    width:100%;
+                    height:100px;
+                    border-bottom:2px solid black;
+                   }
+             .menu{
+                  display:flex;
+                  gap:40px;
+                  align-items:center;
+                  padding:10px;
+                  }
+               .menu a{
+                 color:black;
+                 text-decoration:none;
+                }
+             .logo img{
+                 display:block;
+                 width:75px;
+                 height:75px;
+                 margin:10px auto;
+                }
+        button
+              {
+               cursor:pointer;
+               background-color:#FA9F42;
+               font-family:Arial, sans-serif;
+               padding:2px;
+               border:none;
+               width:60px;
+               border-radius:8px;
+               height:30px;
+              }
+  button:hover
+              {
+                background-color:grey;
+              }
+
+ /*context*/
+            .context
+                   {
+                    display:flex;
+                    flex:1;
+                    }
+  /*sidebar*/
+            .sidebar
+                    {
+                      background-color:red;
+                      padding:5px;
+                      color:white;
+                      display:flex;
+                      flex-direction:column;
+                      flex:0 0 250px;
+                      
+                     } 
+            .sidebar div{
+                          margin-bottom:25px;
+                         }
+            .qualifications,.skills,.contact
+                       {
+                        text-align:center;
+                        border-radius:10px;
+                       }
+                  ol,ul
+                       {
+                        text-align:left;
+                       }
+            ul li::marker,ol li::marker
+                           {
+                             color:black;
+                           }
+  /*content*/
+            .content{
+                      display:flex;
+                      flex-direction:column;
+                      align-items:center;
+                      flex:2;
+                      
+                     }
+                                          
+            .box1
+                 {
+                   border-radius:10px;
+                   text-align:center;
+                   display:flex;
+                   flex-direction:column;
+                   align-items:center;
+                   gap:10px;
+                  
+                 }
+         
+            .box2
+                 {
+                  flex:1;
+                  padding:20px;
+                  border-radius:10px;
+                  text-align:center;
+                  
+                 } 
+            .box3,.box4
+                       {
+                        text-align:center;
+                        border-radius:10px;
+                       }
+            .box1,.box2,.box3,.box4
+                                   {
+                                    margin:20px 0;
+                                   }
+
+            .heading
+                   {
+                     letter-spacing:2px;
+                     word-spacing:8px;
+                   }
+            h1,h2
+                 {
+                   color:black;
+                   font-family:impact,charcoal,sans-serif;
+                 }  
+            table
+                { 
+                 width:400px;
+                 margin:auto;
+                 border-collapse: collapse;
+                 border:3px solid white;
+                }
+           th
+             {
+              background-color:#8AD879;
+              color:black;
+              border:2px solid white;
+              padding:5px;
+              
+             }
+           td{
+              font-family:Tahoma, sans-serif;
+              border:1px solid white;
+             
+              padding:5px;
+             }
+         label
+              {
+                 color:black;
+                 width:80px;
+                 text-align:right;
+              }
+           
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"]{
+                        background-color:#8AD879 ;
+                        color: black;
+                        padding:5px;
+                        border:2px solid black;
+                       }
+input[type="submit"]:hover{
+                           background-color:grey;
+                           color:black;           
+                           }
+           input[type="submit"]{
+                                background-color:#F3533A;
+                                cursor:pointer;
+                                border:2px solid black;
+                                border-radius:8px;
+                                font-family:Arial, sans-serif;
+                                width:70px;
+                                height:35px;
+                               }   
+         form div
+                {
+                 display:flex;
+                 align-items:center;
+                 justify-content:center;
+                 gap:10px;
+                 margin-bottom:10px;
+                 }
+                     hr
+                       {
+                         border:1px solid black;
+                         width:100%;
+                         max-width:500px;
+                         border-radius:1px;
+                       }
+      }
+                   
+</style>
+
+      <title>My Coding Journey</title>
+</head>
+<body>
+<div class="layout">
+                    <!--navbar-->
+              <div class="navbar">
+                    <div class="logo"><img src="Elephant-warrior.png" alt="sample"></div>
+                    <div class="menu">
+                          <a href="#"><b>Home</b></a>
+                          <a href="#"><b>Products</b></a>
+                          <a href="#"><b>ContactUs</b></a>
+                          <button>Login</button>
+                    </div>
+              </div>
+<div class="context">
+       <!--sidebar-->
+<div class="sidebar">
+   <div class="contact">
+        <h2 class="heading">Contact</h2>
+      <ul>
+        <li>7736128870</li>
+        <li>elproffesor433@gmail.com</li>
+        <li>abilinkedin.com</li>
+      </ul>  
+   </div>
+  <div class="qualifications">
+     <h2 class="heading">Qualifications</h2>
+   <ol>
+      <li>10th class</li>
+      <li>12th class</li>
+      <li>Bachelor of computer applications</li>
+   </ol>
+ </div>
+ <div class="skills">
+        <h2 class="heading">Skills</h2>
+   <ul>
+     <li>Basic html coding.</li>
+     <li>Done a villa agency website project.</li>
+     <li>Highly adaptive.</li>
+   </ul>
+  </div>
+</div>
+<div class="content">
+     <div class="box1">
+        <h1 class="heading">ABIN BS</h1>
+           <img src="abi.jpeg" alt="Elephant warrior" width="150">
+           <a href="https://youtube.com/shorts/oSKSDYvQxHs?si=Dl7ymgFXCSzUOt9T"><button><b>Click</b></button></a>
+     </div>
+<hr>            
+   <div class="box2">
+     <h2 class="heading">About me</h2>
+     <p>I am a BCA student trying hard to get a job after my course.
+      I will sincerely put effort to get a job.
+      After html, i will study css.</p>
+   </div>
+
+<hr>
+      <div class="box3">
+            <h2 class="heading">My Learning Progress</h2>
+         <table border="1">
+              <tr>
+                 <th><b>Course</b></th>
+                 <th><b>Time Period</b></th>
+                 <th><b>Knowledge</b></th>
+                 <th><b>Plans</b></th>
+              </tr>
+              <tr>
+                 <td>BCA</td>
+                 <td>3 Years</td>
+                 <td>Bad</td>
+                 <td>Revise Core Subjects</td>
+              </tr>
+              <tr>
+                 <td>HTML</td>
+                 <td>1 Month</td>
+                 <td>Good</td>
+                 <td>Practice Coding Daily</td>
+              </tr>
+              <tr>
+                 <td>CSS</td>
+                 <td>2 Month</td>
+                 <td>Bad</td>
+                 <td>Practice Coding Daily</td>
+              </tr> 
+        </table>
+    </div>
+<hr>
+   <div class="box4">
+        <h2 class="heading">Register</h2>
+
+   <form action="#" method="POST">
+       <div>
+        <label for="username"><b>Name</b></label>
+        <input type="text" id="username" pattern="[A-Za-z ]+" name="username" placeholder="Name" required="">
+       </div>
+       <div>
+        <label for="useremail"><b>Email</b></label>
+        <input type="email" id="useremail" name="useremail" placeholder="Email" required="">
+       </div>
+       <div>
+        <label for="userphone"><b>Phone</b></label>
+        <input type="tel" id="userphone" pattern="[0-9]{10}" name="userphone" placeholder="Phone" required="">
+       </div>
+       <div>
+        <label for="userpassword"><b>Password</b></label>
+        <input type="password" id="userpassword" pattern=".{8,}" name="userpassword" placeholder="Password" required="">
+       </div>
+        <input type="submit" value="Register">
+   </form>
+ </div>
+</div>
+</div>
+</div>
+</body>
+</html>
